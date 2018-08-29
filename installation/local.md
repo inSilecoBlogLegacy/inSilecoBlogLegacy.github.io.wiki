@@ -1,14 +1,4 @@
-#### Install blogdown
-
-```r
-if(!require(devtools)) install.packages('devtools')
-devtools::install_github('rstudio/blogdown')
-```
-
-If you want more info on how this package works, have a look at the blogdown [documentation](https://bookdown.org/yihui/blogdown/), you can also have
-a quick look at [this blog post](https://blog.rstudio.com/2017/09/11/announcing-blogdown/).
-
-#### Deploy the server
+### Deploy the server
 
 0. Make sure you're at the `HEAD` of the `dev` branch and in the inSileco.github.io folder.
 1. Open a terminal and first install Hugo (if not installed already): `Rscript -e 'blogdown::install_hugo()'`
