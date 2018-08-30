@@ -1,5 +1,3 @@
-
-Welcome to the inSileco.github.io wiki!
 In this section we explain how to run the blog locally.
 
 ## Getting started
@@ -43,5 +41,21 @@ may run `Rscript -e 'blogdown::serve_site()'`
 
 ## Workflow
 
+## General principles
 
 If any changes are made on one of the source files, the site will be auto-generated and changes will be displayed at the `localhost` address (`http://127.0.0.1:4321`).
+
+#### Write your own post
+
+0. Clone the repo, make sure your at the `HEAD` of the `dev` branch and in the inSileco.github.io folder;
+1. create a new branch (choose a new that reflects what you are adding, here I chose `sppost`) `git branch sppost`;
+2. switch branch: `git chekout sppost`;
+3. create a new empty post with `Rscript -e 'blogdown::new_post('MY_TITLE')'` in
+you terminal, or `blogdown::new_post('MY_TITLE')` after opening R (again the
+working directory must be the root of this repo); alternatively, use do `hugo new post/yourpost.Rmd`
+which will use the [archetype](https://gohugo.io/content-management/archetypes/);
+`post.Rmd`;
+4. push your new branch to GitHub and open a new PR
+5. assign it to a reviewer;
+6. the reviewer (that might be yourself) squash and merge the post;
+7. do not forget to pull the `dev` branch once all is done.
