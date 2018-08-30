@@ -1,6 +1,6 @@
 * [[Home]]
   * [[Getting started|Home#getting-started]]
-  * [[Worflow|Home#workflow]]
+  * [[Workflow|Home#workflow]]
 * [[Contributing]]
 * [[Posts]]
   * [[Subject matter|Posts#subject-matter]]
