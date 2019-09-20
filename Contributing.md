@@ -1,10 +1,11 @@
-## Who can write a blogpost?
+## Contributors
 
-All members of the `inSileco` team. However an extra step is required: a member
-must first fill out a separate `yaml` file in the `data/authors/` folder
-to provide some details about himself/herself. The easiest way to proceed is to
-copy/paste one existing file of this kind (see below) and to replace the information.
-For the sake of clarity, below is what the `data/authors/kevin.yaml` looks like:
+All members of the `inSileco` team can write a blog post. However an extra step
+is required: a member must first fill out a separate `yaml` file in the
+`data/authors/` folder to provide some details about himself/herself. The
+easiest way to proceed is to copy/paste one existing file of this kind (see
+below) and to replace the information. For the sake of clarity, below is what
+the `data/authors/kevin.yaml` looks like:
 
 ```yaml
 given_name: Kevin
@@ -21,12 +22,12 @@ publons: publons_id
 gscholar: https://scholar.google.co.uk/citations?user=xzvcu7cAAAAJ&hl=fr
 ```
 
-Note that avatars are retrieved from Github accounts. Also, names of these files
+Note that avatars are retrieved from GitHub accounts. Also, names of these files
 can be used as a shortcut to add author's info on posts, so keep them short and
 simple.
 
 
-## How to use Github to publish a post?
+## Use GitHub
 
 The default branch is the `dev` branch, the master branch is where the public
 version of the website is stored. The deployment of the website from the `dev`

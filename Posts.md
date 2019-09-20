@@ -1,5 +1,4 @@
-In this section we explain
-
+In this section we provide a couple of guidelines for people interested in writing a blog post.
 
 
 
@@ -8,20 +7,20 @@ In this section we explain
 The blog is geared towards computational ecology at large. This means that it
 can be directly related to computational ecology, but does not have to be
 explicitly expanding on the subject. For example, it may also deal with ecology,
-your experience as an ecologist and computational tools. It may include
-code, but it may also be an opinion piece or even a short concise literature
-review on a specific subject you may wish to expand on.
+your experience as an ecologist and computational tools. It may include code,
+but it may also be an opinion piece or even a short concise literature review on
+a specific subject you may wish to expand on.
 
 ### How to create and add a new post
 
 A new post is either a `md` or a `rmd` file added in the `content/post` folder.
 There are no limitation in terms of number of character per post. We should
-however be aware that readers rarely (if ever) spend hours reading the same post.
-The table of content is generated using `tocify` and only records title of
+however be aware that readers rarely (if ever) spend hours reading the same
+post. The table of content is generated using `tocify` and only records title of
 level 2 and 3. Level 1 should be used **only** for the title of the posts.
 
-The author of the post must take advantage of the `yaml` front matter to edit the
-meta-data associated with his post. Below is a description of the different
+The author of the post must take advantage of the `yaml` front matter to edit
+the meta-data associated with his post. Below is a description of the different
 fields to be used.
 
 - **author**: who wrote the post (may be a list of co-authors);
@@ -38,14 +37,37 @@ posts;
 - **tweet**: text associated with the tweet button.
 
 Given the kind of posts found of the blog (that could be tricky), the estimated
-time to read the post (`estime`) should better be estimated roughly by ourselves.
-300 words read per minute for a post that is reasonably tricky and less for
-other. Also, the author(s) of the post should take the time to read the code,
-figures, etc. Finally, the author should do his best to select the `tags` so the
-reader easily access posts with similar content.
+time to read the post (`estime`) should better be estimated roughly by
+ourselves. 300 words read per minute for a post that is reasonably tricky and
+less for other. Also, the author(s) of the post should take the time to read the
+code, figures, etc. Finally, the author should do his best to select the `tags`
+so the reader easily access posts with similar content.
 
 
-## Writing guidelines
+### Writing guidelines
+
+:construction: WIP
+
+### Adding build environnement information
+
+In order to make your post as reproducible as possible, it is crucial to add information pertaining to the build environnement. In other words, the author of the post is responsible for providing all the relevant information about the computational tools that were used to run the code details in the blog post.
+
+When writing a post about R, we strongly encourage to copy paste the code below at the end of the post.
+
+```html
+<details>
+  <summary>
+      Session info <i class="fa fa-cogs" aria-hidden="true"></i>
+  </summary>
+    ```{r sessionInfo}
+      sessionInfo()
+    ```
+</details>
+```
+
+This is actually mandatory for posts that are archived and thus no longer build
+by Travis CI.
+
 
 ### Citations and reference list
 
