@@ -8,5 +8,5 @@
   * [[Subject matter|Posts#subject-matter]]
   * [[How to create and add a new post|Posts#how-to-create-and-add-a-new-post]]
   * [[Writing guidelines|Posts#writing-guidelines]]
-  * [[Writing guidelines|Posts#adding-build-environnement-information]]
-  * [[Writing guidelines|Posts#citations-and-reference-list]]
+  * [[Adding build environnement information|Posts#adding-build-environnement-information]]
+  * [[Citations and reference list|Posts#citations-and-reference-list]]
