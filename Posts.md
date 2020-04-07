@@ -25,9 +25,11 @@ fields to be used.
 
 - **author**: who wrote the post (may be a list of co-authors);
 - **date**: when the post was written (YYYY-MM-DD format);
-- **draft**: if `true` the post will not be made `public`, *i.e.* not available on the online version of the website; the post will however be rendered locally;
+- **draft**: if `true` the post will not be made `public`, *i.e.* not available on the online version of the website; the post will however be rendered locally
+and a badge "underDevelopment" will be added;
+- **review**: if `true` a badge will be added to indicate that the post is under review. Posts may also be public (author's choice);
 - **edits**: a list of maps of two elements: *date* and *comment* that are used to describe edits on the post;
-- **estime**: estimated time to read the post;
+- **estime**: estimate of the reading time;
 - **layout**: which layout must be used; note the default layout is the one required for
 posts;
 - **output**: rmarkdown options;
@@ -38,10 +40,10 @@ posts;
 
 Given the kind of posts found of the blog (that could be tricky), the estimated
 time to read the post (`estime`) should better be estimated roughly by
-ourselves. 300 words read per minute for a post that is reasonably tricky and
-less for other. Also, the author(s) of the post should take the time to read the
-code, figures, etc. Finally, the author should do his best to select the `tags`
-so the reader easily access posts with similar content.
+ourselves. 300 words read per minute for a post that is reasonably tricky. Also,
+the author(s) of the post should take the time to read the code, figures, etc.
+Finally, the author should do his best to select the tags, so the reader easily
+access posts with similar content.
 
 
 ### Writing guidelines
@@ -55,13 +57,19 @@ In order to make your post as reproducible as possible, it is crucial to add inf
 When writing a post about R, we strongly encourage to copy paste the code below at the end of the post.
 
 ```html
+<br><br>
 <details>
-  <summary>
-      Session info <i class="fa fa-cogs" aria-hidden="true"></i>
-  </summary>
-    ```{r sessionInfo}
-      sessionInfo()
-    ```
+<summary>
+  <h4>
+    <i class="fa fa-cogs" aria-hidden="true"></i> Session info
+    <i class="fa fa-chevron-down" aria-hidden="true"></i>
+  </h4>
+</summary>
+
+<!-- uncomment below in your post  -->
+<!-- ```{R sessionInfo}
+sessionInfo()
+``` -->
 </details>
 ```
 
@@ -93,4 +101,11 @@ link-citations: yes
 
 In-text citations are added to posts using [common markdown citation
 procedures](https://rmarkdown.rstudio.com/authoring_bibliographies_and_citations.html)
-and the bibliography is added by finishing the post with the header `### References`.
+and the bibliography is added by finishing the post with the header `###
+References`.
+
+Also, when you need to add a link to an R package, you may find these three
+functions from helpful: `url_cran()`, `url_bioc()` and `url_gh()`. They are
+available in our [inSilecoRef](https://github.com/inSileco/inSilecoRef) package
+that is loaded by in `codeChunkSetUp.R` that should be loaded at the beginning
+of every post. Then, any of these functions can be used in [inline code](https://rmarkdown.rstudio.com/lesson-4.html). For instance,  `` `r "\u0060r url_cran("ps") \u0060"` `` will add the link to the CRAN for the package `ps`. 

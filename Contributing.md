@@ -23,18 +23,20 @@ gscholar: https://scholar.google.co.uk/citations?user=xzvcu7cAAAAJ&hl=fr
 ```
 
 Note that avatars are retrieved from GitHub accounts. Also, names of these files
-can be used as a shortcut to add author's info on posts, so keep them short and
-simple.
+can be used as a shortcut to add author's info on posts, so keep you better keep
+them short and simple.
 
 
 ## Use GitHub
 
-The default branch is the `dev` branch, the master branch is where the public
-version of the website is stored. The deployment of the website from the `dev`
-branch to the `master` branch is handled by Travis (see `.travis.yml` and the
-Travis settings for more information).
+The default branch is the `dev` branch, the `master` branch is dedicated to the
+public version of the website. The deployment of the website from the `dev`
+branch to the `master` branch is handled by [Travis
+CI](https://travis-ci.org/github/inSileco/inSileco.github.io) (see `.travis.yml`
+and the Travis settings for more information).
 
-For substantial changes in the features of the website we strongly encourage to
-create a new branch and create a pull request to add the desired features.
-Depending on your skills you may benefit from a review. Creating a new branch
-is also encouraged for new posts.
+For substantial changes in the features of the website, we strongly encourage to
+create a new branch for the development of new feature follow by a pull request
+when the desired features is ready. Depending on your skills you may benefit
+from a review. Note that we also encourage new branches (and a pull request) for
+new blog posts.
