@@ -101,11 +101,13 @@ link-citations: yes
 
 In-text citations are added to posts using [common markdown citation
 procedures](https://rmarkdown.rstudio.com/authoring_bibliographies_and_citations.html)
-and the bibliography is added by finishing the post with the header `###
+and the bibliography is added by finishing the post with the header `##
 References`.
 
 Also, when you need to add a link to an R package, you may find these three
 functions from helpful: `url_cran()`, `url_bioc()` and `url_gh()`. They are
 available in our [inSilecoRef](https://github.com/inSileco/inSilecoRef) package
 that is loaded by in `codeChunkSetUp.R` that should be loaded at the beginning
-of every post. Then, any of these functions can be used in [inline code](https://rmarkdown.rstudio.com/lesson-4.html). For instance,  `` `r "\u0060r url_cran("ps") \u0060"` `` will add the link to the CRAN for the package `ps`. 
+of every post. Then, any of these functions can be used in [inline
+code](https://rmarkdown.rstudio.com/lesson-4.html). For instance,  `` `r
+url_cran("ps")` `` will add the link to the CRAN for the package `ps`.

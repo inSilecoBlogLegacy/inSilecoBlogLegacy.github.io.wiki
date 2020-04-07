@@ -40,3 +40,11 @@ create a new branch for the development of new feature follow by a pull request
 when the desired features is ready. Depending on your skills you may benefit
 from a review. Note that we also encourage new branches (and a pull request) for
 new blog posts.
+
+
+
+
+<!-- ## Naming files
+So far, it should reflect the content of the post and its length should be less than 255 characers.
+## Media files format
+No rules yet!  
