@@ -27,15 +27,17 @@ fields to be used.
 - **date**: when the post was written (YYYY-MM-DD format);
 - **draft**: if `true` the post will not be made `public`, *i.e.* not available on the online version of the website; the post will however be rendered locally
 and a badge "underDevelopment" will be added;
-- **review**: if `true` a badge will be added to indicate that the post is under review. Posts may also be public (author's choice);
 - **edits**: a list of maps of two elements: *date* and *comment* that are used to describe edits on the post;
 - **estime**: estimate of the reading time;
 - **layout**: which layout must be used; note the default layout is the one required for
 posts;
+- **license**: by default, content is licensed under CC-BY-4.0, if you need another licence, please specify its name in the sub-field `name` and a link to the description of the license under the `url` sub-field. If you are fine with CC-BY-4.0, do not add this field! 
 - **output**: rmarkdown options;
+- **review**: if `true` a badge will be added to indicate that the post is under review. Posts may also be public (author's choice);
 - **reviewer**: reviewer(s) of the post;
 - **tags**: keywords used to index posts;
 - **title**: title of the blog post;
+- **rbloggers**: if `true` then the post will be added to our `r-bloggers/index.xml` rss flux, shared on r-bloggers and a badge will be added;
 - **tweet**: text associated with the tweet button.
 
 Given the kind of posts found of the blog (that could be tricky), the estimated
