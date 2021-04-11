@@ -10,3 +10,4 @@
   * [[Writing guidelines|Posts#writing-guidelines]]
   * [[Adding build environnement information|Posts#adding-build-environnement-information]]
   * [[Citations and reference list|Posts#citations-and-reference-list]]
+* [[Miscellaneous]]
