@@ -31,7 +31,7 @@ and a badge "underDevelopment" will be added;
 - **estime**: estimate of the reading time;
 - **layout**: which layout must be used; note the default layout is the one required for
 posts;
-- **license**: by default, content is licensed under CC-BY-4.0, if you need another licence, please specify its name in the sub-field `name` and a link to the description of the license under the `url` sub-field. If you are fine with CC-BY-4.0, do not add this field! 
+- **license**: by default, content is licensed under CC-BY-4.0, if you need another licence, please specify its name in the sub-field `name` and a link to the description of the license under the `url` sub-field. If you are fine with CC-BY-4.0, do not add this field!
 - **output**: rmarkdown options;
 - **review**: if `true` a badge will be added to indicate that the post is under review. Posts may also be public (author's choice);
 - **reviewer**: reviewer(s) of the post;
@@ -113,3 +113,18 @@ that is loaded by in `codeChunkSetUp.R` that should be loaded at the beginning
 of every post. Then, any of these functions can be used in [inline
 code](https://rmarkdown.rstudio.com/lesson-4.html). For instance,  `` `r
 url_cran("ps")` `` will add the link to the CRAN for the package `ps`.
+
+
+
+### Archiving a posts
+
+There are posts that are heavy, either because of the computational resources it takes to be generated (e.g. benchmarks, data retrieval) or because of its dependency tree. After a while it may be better to avoid re-building such posts. In this case, the post should be archived, which simply means the post is no longer rebuilt on deployment and therefore the code is no longer been checked for newer released of packages.
+
+The process to archive a post is as follows:
+
+1. the post is rebuilt one more time with `.Rmarkdown` as file extension rather than `.Rmd` so that a `.markdown` file is generated ([see this explanation for further details](https://bookdown.org/yihui/blogdown/output-format.html));
+
+2. the `.Rmarkdown` should be moved to `static/oldsouce` and the extension should
+be switched to `.Rmarkdown.origin` to avoid `blogdown` attempts to build the post;
+
+3. the YAML header of the `.markdown` should include `archived: YYYY-MM-DD` so that a badge could be added to indicate when the post was archived. Note that as we add a `sessionInfo()` at the end of all posts, the reader will always be able to check the versions of R and packages that were used to generate the post.
