@@ -1,4 +1,4 @@
-In this section we provide a couple of guidelines for people interested in writing a blog post.
+In this section we provide guidelines for people interested in writing a blog post.
 
 
 
@@ -13,7 +13,12 @@ a specific subject you may wish to expand on.
 
 ### How to create and add a new post
 
-A new post is either a `md` or a `rmd` file added in the `content/post` folder.
+A new post is a Markdown or an R Markdown file added in the `content/post` folder.
+Importantly enough, `blogdown` offer two main ways to render R Markdown files (see 
+https://bookdown.org/yihui/blogdown/output-format.html). Post can use any of them, but currently 
+the syntax highlighting is much nicer with chroma (set in `static/css/syntax.css`), and thus, unless 
+specific features not supported by Goldmark are required, `.Rmarkdown` and `.markdown` file 
+extensions are preferred.
 There are no limitation in terms of number of character per post. We should
 however be aware that readers rarely (if ever) spend hours reading the same
 post. The table of content is generated using `tocify` and only records title of
@@ -50,11 +55,10 @@ access posts with similar content.
 
 ### Writing guidelines
 
-:construction: WIP
 
-### Adding build environnement information
+### Adding build environment information
 
-In order to make your post as reproducible as possible, it is crucial to add information pertaining to the build environnement. In other words, the author of the post is responsible for providing all the relevant information about the computational tools that were used to run the code details in the blog post.
+In order to make your post as reproducible as possible, it is crucial to add information pertaining to the build envireonnement. In other words, the author of the post is responsible for providing all the relevant information about the computational tools that were used to run the code details in the blog post.
 
 When writing a post about R, we strongly encourage to copy paste the code below at the end of the post.
 
@@ -77,6 +81,16 @@ sessionInfo()
 
 This is actually mandatory for posts that are archived and thus no longer build
 by Travis CI.
+
+
+
+### Figures
+
+#### Format 
+
+Figure can use any format (see https://bookdown.org/yihui/rmarkdown-cookbook/graphical-device.html)
+PNG and SVG are however preferred. For SVG `dev:svg` must be avoided and `dev:svglite` should 
+be used insteade (see https://stackoverflow.com/questions/50767445/how-to-fix-failed-to-load-cairo-dll-in-r).
 
 
 ### Citations and reference list
