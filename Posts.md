@@ -69,13 +69,16 @@ by Travis CI.
 
 
 
-### Figures
+### Images, figures, video
 
-#### Format 
+#### Format
 
 Figures can use any formats (see https://bookdown.org/yihui/rmarkdown-cookbook/graphical-device.html)
 PNG and SVG are however preferred. For SVG, `dev:svg` must be avoided and `dev:svglite` should 
 be used instead (see https://stackoverflow.com/questions/50767445/how-to-fix-failed-to-load-cairo-dll-in-r).
+
+For videos, either [Advanced Video Coding](https://en.wikipedia.org/wiki/Advanced_Video_Coding) or [WebM](https://en.wikipedia.org/wiki/WebM) are recommended.
+
 
 #### Shortcodes 
 
@@ -101,6 +104,8 @@ to add a caption (see https://yihui.org/knitr/options/):
     ```{R myfig, fig.width}
     knitr::include_graphics("path/myfig.png")
     ```
+
+Hugo natively includes [shortcodes](https://gohugo.io/content-management/shortcodes/) to embed videos hosted on vimeo and youtube.
 
 
 ### Citations and reference list
