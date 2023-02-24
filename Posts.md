@@ -110,33 +110,23 @@ Hugo natively includes [shortcodes](https://gohugo.io/content-management/shortco
 
 ### Citations and reference list
 
-A common reference management system has been set up for the blog. We are
-working from a common `.bib` file: `~/data/bib/inSilecoRef.bib`. Updating this
-file with new references is done by adding DOIs to the file
-`~/data/bib/listDOI.csv` and adding this code to the main body of posts
-that need a bibliography:
+Citations are handled in R Markdown files (see https://bookdown.org/yihui/rmarkdown-cookbook/bibliography.html) but not in Markdown files. You can use your own bib file for your post, or you can use the common reference management system that has been set up for the blog. 
 
-```{r bibSetUp, echo = FALSE}
-source('../../static/Rscript/bibSetUp.R')
-```
+The common reference list is a `.bib` file: `~/data/bib/inSileco.bib`. `inSileco.bib` that is built via the following script: `static/ref/createRefList.R`. There are three ways to add a reference to the reference list:
+1. adding a DOI in `dois.csv`,
+2. adding a package name directly in `createRefList.R`,
+3. adding a bib entry directly in `inSileco_nodoi.bib`
 
-Note that the path needs to be adjusted depending on the path of the post.
-Link to the bibliography and the citation style is then added to the yaml
-header of the posts:
+Once the reference has been added, to use is, you can use the following fields in the yaml front-matter:
 
 ```yaml
-bibliography: [../../data/bib/inSilecoRef.bib]
-csl: [../../data/bib/nature.csl]
+bibliography: "`r path_ref_bib`"
+csl: "`r path_ref_csl`"
 link-citations: yes
 ```
 
-In-text citations are added to posts using [common markdown citation
-procedures](https://rmarkdown.rstudio.com/authoring_bibliographies_and_citations.html)
-and the bibliography is added by finishing the post with the header `##
-References`.
-
 Also, three helper functions to add links to R packages are available:
-  * `url_cran()`: add the canonical link to the CRAN main page of a given package;
+  * `url_cran("pkg")`: add the canonical link to the CRAN main page of `"pkg"` (or the main page of the CRAN if `pkg = ""`);
   * `url_bioc()`: similar function, but for Bioconductor packages;
   * `url_gh()`: similar function, but for GitHub repositories;
 
@@ -144,7 +134,6 @@ These functions are available in our [inSilecoRef](https://github.com/inSileco/i
 that is loaded in `.Rprofile` and thus available for all posts. These functions 
 can also be used in [inline code](https://rmarkdown.rstudio.com/lesson-4.html). For instance, `` `r
 url_cran("ps")` `` will add the link to the CRAN for the package `ps`.
-
 
 
 ### Archiving a post
