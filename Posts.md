@@ -112,7 +112,14 @@ Hugo natively includes [shortcodes](https://gohugo.io/content-management/shortco
 
 Citations are handled in R Markdown files (see https://bookdown.org/yihui/rmarkdown-cookbook/bibliography.html) but not in Markdown files. You can use your own bib file for your post, or you can use the common reference management system that has been set up for the blog. 
 
-The common reference list is a `.bib` file: `~/data/bib/inSileco.bib`. `inSileco.bib` that is built via the following script: `static/ref/createRefList.R`. There are three ways to add a reference to the reference list:
+The common reference list is a `.bib` file: `~/data/bib/inSileco.bib`. `inSileco.bib` that is built via the following script: `static/ref/createRefList.R` that 
+can be executed with using the makefile (should work on Linux and MacOS): 
+
+```sh 
+make biblio
+```
+
+There are three ways to add a reference to the reference list:
 1. adding a DOI in `dois.csv`,
 2. adding a package name directly in `createRefList.R`,
 3. adding a bib entry directly in `inSileco_nodoi.bib`
