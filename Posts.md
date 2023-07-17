@@ -132,6 +132,12 @@ csl: "`r path_ref_csl`"
 link-citations: yes
 ```
 
+Note that by default the references will be appended at the end of your post, and we recommend using a header `# References` at the end of the post. In some cases, you might want to decide where the reference list should be placed. To do so, use the following tag where the list should be added:
+
+```html
+<div id="refs"></div>
+```
+
 Also, three helper functions to add links to R packages are available:
   * `url_cran("pkg")`: add the canonical link to the CRAN main page of `"pkg"` (or the main page of the CRAN if `pkg = ""`);
   * `url_bioc()`: similar function, but for Bioconductor packages;
